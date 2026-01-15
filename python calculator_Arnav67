@@ -1,0 +1,46 @@
+### this is a python calculator in which you can do mathamatical calculations that includes addition, subtraction, multiplaction, and division
+import math
+print("HI CHAT THIS IS A PYTHON CALCULATOR BUILT BY A 13 YR OLD")
+a = float(input("Enter a number"))
+b = float(input("Enter another number"))
+c = input("Enter the operation u want to do adition or subtraction")
+add = a+b
+sub = a-b
+multi = a*b
+divi = a/b
+if c == "add":
+    print("ur answer is",add)
+elif c == "sub":
+    print("ur answer is",sub)
+elif c == "multi":
+    print("ur answer is",multi)
+elif c == "div":
+    print("ur answer is",divi)
+else:
+    print("incorrect input plsssss reenter by darshan")
+def py_calci():
+    print("HI CHAT THIS IS A PYTHON CALCULATOR BUILT BY A 13 YR OLD")
+    a = float(input("Enter a number"))
+    b = float(input("Enter another number"))
+    c = input("Enter the operation u want to do adition or subtraction")
+    add = a+b
+    sub = a-b
+    multi = a*b
+    divi = a/b
+    if c == "add":
+        print("ur answer is",add)
+    elif c == "sub":
+        print("ur answer is",sub)
+    elif c == "multi":
+        print("ur answer is",multi)
+    elif c == "div":
+        print("ur answer is",divi)
+    else:
+        print("incorrect input plsssss reenter by darshan")
+ac = input("Do u want to input another number")
+if ac == "yes":
+    py_calci()
+elif ac== "no":
+    print("BYE BYE")
+
+    
